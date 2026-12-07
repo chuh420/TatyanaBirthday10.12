@@ -757,17 +757,17 @@ function celebrate() {
   navigator.vibrate?.([40, 80, 40, 80, 120])
   const cx = (wicks[0].x + wicks[1].x) / 2
   const cy = wicks[0].y
-  for (let i = 0; i < 240; i++) {
+  for (let i = 0; i < 170; i++) {
     const a = rnd(-Math.PI * 0.92, -Math.PI * 0.08)
     const v = rnd(260, 820) * sc
     spawn({ x: cx + rnd(-30, 30), y: cy + rnd(-10, 20), vx: Math.cos(a) * v, vy: Math.sin(a) * v, size: rnd(5, 9) * sc, life: rnd(5, 8), col: pick(FLOWER), grav: 260, drag: 1.3 })
   }
-  for (let i = 0; i < 60; i++) {
+  for (let i = 0; i < 40; i++) {
     const a = rnd(0, Math.PI * 2)
     const v = rnd(120, 520) * sc
     spawn({ x: cx, y: cy, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 160, size: rnd(7, 14) * sc, life: rnd(1.5, 3), type: S.Sparkle, col: [1, 0.85, 0.55], grav: 60, drag: 1.4 })
   }
-  for (let i = 0; i < 90; i++) spawn({ x: rnd(0, W), y: scrollY - rnd(10, H), vy: rnd(40, 90), size: rnd(5, 8) * sc, life: rnd(9, 13), col: pick(FLOWER), grav: 8, drag: 0.2, age: -rnd(0, 1.5) })
+  for (let i = 0; i < 60; i++) spawn({ x: rnd(0, W), y: scrollY - rnd(10, H), vy: rnd(40, 90), size: rnd(5, 8) * sc, life: rnd(9, 13), col: pick(FLOWER), grav: 8, drag: 0.2, age: -rnd(0, 1.5) })
   window.setTimeout(() => {
     const letter = $('#letter')
     letter.hidden = false
