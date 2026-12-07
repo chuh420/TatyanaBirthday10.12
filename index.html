@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>с днём рождения, мам!</title>
+    <meta name="description" content="маленький сад ко дню рождения" />
+    <meta name="theme-color" content="#090c24" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta property="og:title" content="с днём рождения, мам!" />
+    <meta property="og:description" content="открой со звуком" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23ff8fab'%3E%3Ccircle cx='50' cy='28' r='18'/%3E%3Ccircle cx='72' cy='45' r='18'/%3E%3Ccircle cx='64' cy='71' r='18'/%3E%3Ccircle cx='36' cy='71' r='18'/%3E%3Ccircle cx='28' cy='45' r='18'/%3E%3C/g%3E%3Ccircle cx='50' cy='52' r='12' fill='%23ffd36b'/%3E%3C/svg%3E" />
+    <style>html{background:#090c24}</style>
+    <script type="module" crossorigin src="./assets/index-BzNPCREj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJz7qDtk.css">
+  </head>
+  <body class="locked">
+    <canvas id="garden" aria-hidden="true"></canvas>
+
+    <div id="intro">
+      <button id="start" type="button">
+        <span class="start-main">нажми сюда</span>
+        <span class="start-hint">лучше со звуком</span>
+      </button>
+    </div>
+
+    <button id="sound" type="button" aria-label="звук" aria-pressed="true" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9h4l5-4v14l-5-4H4z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></svg>
+    </button>
+
+    <main>
+      <section class="scene hero" data-t="0.02">
+        <h1 class="sr">с днём рождения, мам!</h1>
+        <div class="word" id="heroWord" aria-hidden="true"></div>
+        <p class="sub rv">этот сад растёт от твоих касаний. потыкай</p>
+        <div class="hint" id="scrollHint">листай вниз<span></span></div>
+      </section>
+
+      <section class="scene dawn" data-t="0.25">
+        <p class="big rv">39 лет назад случилось самое важное событие: на&nbsp;свет появилась ты.</p>
+        <p class="big rv">без тебя тут ничего бы не выросло. ни этот сад, ни я, ни Даурен.</p>
+        <figure class="ph rv tall left"><div class="frame"><img src="photos/swing.webp" width="750" height="1000" alt="мама с Дауреном на качелях" loading="lazy" decoding="async" /></div></figure>
+        <figure class="ph rv wide right"><div class="frame"><img src="photos/china.webp" width="1000" height="750" alt="семейное селфи в китае" loading="lazy" decoding="async" /><figcaption>тут я сидел дома, пока вы были в китае</figcaption></div></figure>
+      </section>
+
+      <section class="scene day" data-t="0.48">
+        <figure class="ph rv tall center"><div class="frame"><img src="photos/zoo.webp" width="750" height="1000" alt="мама с попугаем, я с удавом" loading="lazy" decoding="async" /><figcaption>ты держишь попугая, удав держит меня</figcaption></div></figure>
+        <figure class="ph rv tall right small"><div class="frame"><img src="photos/snake.webp" width="750" height="1000" alt="я с удавом" loading="lazy" decoding="async" /></div></figure>
+        <figure class="ph rv wide left"><div class="frame"><img src="photos/wheel.webp" width="1000" height="563" alt="мама на колесе обозрения" loading="lazy" decoding="async" /></div></figure>
+        <figure class="ph rv wide right"><div class="frame"><img src="photos/guitar.webp" width="1000" height="750" alt="мама с гитарой" loading="lazy" decoding="async" /></div></figure>
+        <figure class="ph rv tall left"><div class="frame"><img src="photos/bridge.webp" width="750" height="1000" alt="мама на мостике в парке" loading="lazy" decoding="async" /></div></figure>
+      </section>
+
+      <section class="scene dusk" data-t="0.72">
+        <h2 class="rv">спасибо тебе</h2>
+        <ul class="thanks">
+          <li class="rv">за терпение. его понадобилось много, я знаю</li>
+          <li class="rv">за то, что всегда знаешь, где лежат мои вещи. даже когда я сам не знаю</li>
+          <li class="rv">за еду, после которой никакая другая не нравится</li>
+          <li class="rv">за то, что ты всегда на моей стороне</li>
+        </ul>
+        <p class="big rv papa">и папе спасибо, что тебя нашёл</p>
+        <figure class="ph rv tall right"><div class="frame"><img src="photos/cafe.webp" width="563" height="1000" alt="мама с папой в кафе" loading="lazy" decoding="async" /></div></figure>
+        <figure class="ph rv tall left"><div class="frame"><img src="photos/bear.webp" width="829" height="1000" alt="мама с папой и большим медведем" loading="lazy" decoding="async" /></div></figure>
+      </section>
+
+      <section class="scene night" data-t="0.9">
+        <h2 class="sr">39</h2>
+        <div class="word" id="nightWord" aria-hidden="true"></div>
+        <p class="big rv">официально всё ещё «до сорока»</p>
+        <p class="rv">в этом саду 39 цветков, по одному на каждый твой год. сажал почти вручную</p>
+      </section>
+
+      <section class="scene cake" data-t="1">
+        <h2 class="wish rv">загадай желание</h2>
+        <div class="cake-box rv" id="cakeBox"></div>
+        <button id="blow" class="blow rv" type="button">задуть</button>
+        <p class="done" id="done" hidden>желание принято. исполнение уже началось</p>
+      </section>
+
+      <section class="scene letter" id="letter" data-t="1" hidden>
+        <div class="paper">
+          <p class="ln">мам, я не всегда говорю это вслух, поэтому сделал целый сайт.</p>
+          <p class="ln">ты самая внимательная, терпеливая и заботливая мама из всех.</p>
+          <p class="ln">желаю тебе здоровья и спокойствия, чтобы планы сбывались, поездок было больше, а забот меньше. и чтобы ты чаще отдыхала, а не заботилась обо всех вокруг. ну и поменьше поводов волноваться за меня.</p>
+          <p class="ln love">люблю тебя.</p>
+        </div>
+      </section>
+    </main>
+
+    <noscript><p style="color:#fff;font:20px serif;padding:24px">с днём рождения, мам! этот сайт лучше открыть в браузере с включённым javascript.</p></noscript>
+  </body>
+</html>
